@@ -4,6 +4,11 @@
 
 ## permutePath() function
 
+> Warning: This API is now obsolete.
+> 
+> Use  instead with a validated [CookiePath](./tough-cookie.cookiepath.md) value.
+> 
+
 Generates the permutation of all possible values that [pathMatch()](./tough-cookie.pathmatch.md) the `path` parameter. The array is in longest-to-shortest order. Useful when building custom [Store](./tough-cookie.store.md) implementations.
 
 **Signature:**

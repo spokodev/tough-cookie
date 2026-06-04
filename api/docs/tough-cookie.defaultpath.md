@@ -4,6 +4,11 @@
 
 ## defaultPath() function
 
+> Warning: This API is now obsolete.
+> 
+> Use  instead.
+> 
+
 Given a current request/response path, gives the path appropriate for storing in a cookie. This is basically the "directory" of a "file" in the path, but is specified by [RFC6265 - Section 5.1.4](https://www.rfc-editor.org/rfc/rfc6265.html#section-5.1.4)<!-- -->.
 
 **Signature:**

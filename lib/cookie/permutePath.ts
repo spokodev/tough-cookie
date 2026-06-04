@@ -11,7 +11,7 @@ import { CookiePath } from './cookiePath.js'
  * ```
  *
  * @param path - the path to generate permutations for
- * @deprecated Use {@link CookiePath.permute} instead with a validated {@link CookiePath} value.
+ * @deprecated Use {@link (CookiePath:variable).permute} instead with a validated {@link (CookiePath:type)} value.
  * @public
  */
 export function permutePath(path: string): string[] {

@@ -4,6 +4,11 @@
 
 ## pathMatch() function
 
+> Warning: This API is now obsolete.
+> 
+> Use  instead with validated [CookiePath](./tough-cookie.cookiepath.md) values.
+> 
+
 Answers "does the request-path path-match a given cookie-path?" as per [RFC6265 Section 5.1.4](https://www.rfc-editor.org/rfc/rfc6265.html#section-5.1.4)<!-- -->. This is essentially a prefix-match where cookiePath is a prefix of reqPath.
 
 **Signature:**

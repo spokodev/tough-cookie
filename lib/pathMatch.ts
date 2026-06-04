@@ -14,7 +14,7 @@ import { CookiePath } from './cookie/cookiePath.js'
  *
  * @param reqPath - the path of the request
  * @param cookiePath - the path of the cookie
- * @deprecated Use {@link CookiePath.match} instead with validated {@link CookiePath} values.
+ * @deprecated Use {@link (CookiePath:variable).match} instead with validated {@link (CookiePath:type)} values.
  * @public
  */
 export function pathMatch(reqPath: string, cookiePath: string): boolean {

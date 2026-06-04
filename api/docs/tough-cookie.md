@@ -362,6 +362,16 @@ Description
 </th></tr></thead>
 <tbody><tr><td>
 
+[CookiePath](./tough-cookie.cookiepath.md)
+
+
+</td><td>
+
+
+
+</td></tr>
+<tr><td>
+
 [PrefixSecurityEnum](./tough-cookie.prefixsecurityenum.md)
 
 
@@ -406,6 +416,19 @@ Description
 
 </th></tr></thead>
 <tbody><tr><td>
+
+[CookiePath](./tough-cookie.cookiepath.md)
+
+
+</td><td>
+
+A nominal type representing a validated cookie path that starts with `/`<!-- -->.
+
+Construct via  or . Use  for RFC 6265 §5.1.4 path matching and  for RFC 6265 §5.1.4 default path computation.
+
+
+</td></tr>
+<tr><td>
 
 [Nullable](./tough-cookie.nullable.md)
 

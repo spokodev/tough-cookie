@@ -123,6 +123,21 @@ export class CookieJar {
 }
 
 // @public
+export type CookiePath = string & {
+    readonly [tag]: true;
+};
+
+// @public (undocumented)
+export const CookiePath: {
+    ROOT: CookiePath;
+    parse(input: string): CookiePath | undefined;
+    parentPath(path: CookiePath): CookiePath | undefined;
+    defaultPath(path?: Nullable<string>): CookiePath;
+    match(reqPath: CookiePath, cookiePath: CookiePath): boolean;
+    permute(path: CookiePath): CookiePath[];
+};
+
+// @public
 export interface CreateCookieJarOptions {
     allowSecureOnLocal?: boolean | undefined;
     allowSpecialUseDomain?: boolean | undefined;
@@ -149,7 +164,7 @@ export interface CreateCookieOptions {
     value?: string;
 }
 
-// @public
+// @public @deprecated
 export function defaultPath(path?: Nullable<string>): string;
 
 // @public
@@ -236,13 +251,13 @@ export interface ParseCookieOptions {
 // @public
 export function parseDate(cookieDate: Nullable<string>): Date | undefined;
 
-// @public
+// @public @deprecated
 export function pathMatch(reqPath: string, cookiePath: string): boolean;
 
 // @public
 export function permuteDomain(domain: string, allowSpecialUseDomain?: boolean): string[] | undefined;
 
-// @public
+// @public @deprecated
 export function permutePath(path: string): string[];
 
 // @public

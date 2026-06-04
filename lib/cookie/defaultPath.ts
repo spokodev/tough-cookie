@@ -37,7 +37,7 @@ import { CookiePath } from './cookiePath.js'
  * ```
  *
  * @param path - the path portion of the request-uri (excluding the hostname, query, fragment, and so on)
- * @deprecated Use {@link CookiePath.defaultPath} instead.
+ * @deprecated Use {@link (CookiePath:variable).defaultPath} instead.
  * @public
  */
 export function defaultPath(path?: Nullable<string>): string {

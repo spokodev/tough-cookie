@@ -5,9 +5,9 @@ declare const tag: unique symbol
 /**
  * A nominal type representing a validated cookie path that starts with `/`.
  *
- * Construct via {@link CookiePath.parse} or {@link CookiePath.ROOT}.
- * Use {@link CookiePath.match} for RFC 6265 §5.1.4 path matching
- * and {@link CookiePath.defaultPath} for RFC 6265 §5.1.4 default path computation.
+ * Construct via {@link (CookiePath:variable).parse} or {@link (CookiePath:variable).ROOT}.
+ * Use {@link (CookiePath:variable).match} for RFC 6265 §5.1.4 path matching
+ * and {@link (CookiePath:variable).defaultPath} for RFC 6265 §5.1.4 default path computation.
  *
  * @public
  */
@@ -23,7 +23,7 @@ export const CookiePath = {
   ROOT: '/' as CookiePath,
 
   /**
-   * Validates that the input starts with `/` and returns a {@link CookiePath},
+   * Validates that the input starts with `/` and returns a {@link (CookiePath:type)},
    * or `undefined` if the input is not a valid cookie path.
    *
    * @param input - the string to validate
@@ -87,7 +87,7 @@ export const CookiePath = {
   },
 
   /**
-   * Generates all possible path values that {@link CookiePath.match | match} the given path.
+   * Generates all possible path values that {@link (CookiePath:variable).match | match} the given path.
    * The array is in longest-to-shortest order.
    *
    * @param path - a validated cookie path
